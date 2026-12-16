@@ -1,3 +1,5 @@
+> **Archived.** This is the original R Shiny version of DigiLab. It has been replaced by the current platform at [digilab.cards](https://digilab.cards), and this repo is no longer maintained.
+
 # DigiLab
 
 A regional tournament tracking application for the Digimon Trading Card Game community. Track player performance, store activity, deck meta, and local tournament results.
